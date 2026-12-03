@@ -45,3 +45,5 @@ rich text as HTML, a file as a public http(s) URL (optionally `URL|alternative t
 text form. An update (`POST` or `PUT /api/ezp/v2/content/node/<node id>`) publishes a new version with the values
 sent, keeps the other attributes, and adds a translation when `languageLocale` names a language the object does not
 have yet; it answers 200 with the new version, or 202 when a workflow holds the publication.
+
+**Official status:** Officially Supported for Exponential 6.
