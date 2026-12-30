@@ -47,3 +47,9 @@ sent, keeps the other attributes, and adds a translation when `languageLocale` n
 have yet; it answers 200 with the new version, or 202 when a workflow holds the publication.
 
 **Official status:** Officially Supported for Exponential 6.
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
+The copyright notices of the original authors stay valid.
